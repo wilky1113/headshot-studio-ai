@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#f5f6f8;color:#18243a}header,footer{padding:20px max(5%,calc((100% - 1000px)/2));display:flex;justify-content:space-between;gap:16px;background:white}main{max-width:1000px;margin:auto;padding:24px}.hero{background:#14243d;color:white;padding:clamp(24px,6vw,70px);border-radius:24px;margin-bottom:24px}h1{font-size:clamp(36px,6vw,66px);line-height:1.05;margin:20px 0}h2{margin-top:28px}small{font-size:13px;letter-spacing:1px}form,.panel{background:white;padding:clamp(18px,4vw,40px);border-radius:20px}label{display:block;margin:14px 0}input:not([type=radio]):not([type=checkbox]),select{display:block;width:100%;padding:12px;border:1px solid #b6c0ce;border-radius:8px;font:inherit}button,.button{display:inline-block;background:#245bc5;color:white;border:0;border-radius:9px;padding:14px 22px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}button:disabled{opacity:.5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}.choice{border:1px solid #ccd3df;border-radius:10px;padding:8px;cursor:pointer;margin:0}.choice:has(input:checked){outline:3px solid #245bc5}.swatch{height:90px;border-radius:6px;display:block}.preview{width:100%;height:120px;object-fit:cover;border-radius:8px}.consent{font-size:14px}a{color:#245bc5}footer{flex-wrap:wrap}table{width:100%;border-collapse:collapse}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}.scroll{overflow:auto}.metric{padding:18px;background:#eef2f8;border-radius:10px}.metric strong{display:block;font-size:26px}
+.swatch-0{background:linear-gradient(120deg,#423b35,#b8a58c)}
+.swatch-1{background:linear-gradient(120deg,#ddd,#888)}
+.swatch-2{background:#fff}
+.swatch-3{background:linear-gradient(120deg,#111,#454545)}
+.swatch-4{background:linear-gradient(120deg,#14243d,#577fa5)}
+.swatch-5{background:linear-gradient(120deg,#a7c1d0,#e5e9ed)}
+.swatch-6{background:linear-gradient(120deg,#476849,#b6c9a0)}
+.swatch-7{background:linear-gradient(120deg,#65748a,#d1b9a0)}
+.swatch-8{background:#d9c5ae}
+.swatch-9{background:linear-gradient(120deg,#e0d8cc,#9faeb4)}
